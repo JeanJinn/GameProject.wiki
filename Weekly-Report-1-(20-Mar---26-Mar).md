@@ -1,0 +1,7 @@
+Jirapat (206)
+ - Created the class heart in Class Heart.
+ - Write code for "Life System" and new game over conditon
+
+Tindanai (210)
+ - designed new mode of the game
+ - designed and fined images and sound effects for the game
