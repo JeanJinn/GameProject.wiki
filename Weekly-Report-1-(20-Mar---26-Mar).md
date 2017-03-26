@@ -5,3 +5,6 @@ Jirapat (206)
 Tindanai (210)
  - designed new mode of the game
  - designed and fined images and sound effects for the game
+
+I send late
+ - add effects when mouse is over the buttons
