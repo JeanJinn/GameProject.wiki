@@ -5,5 +5,5 @@ Tindanai(210)
 * Add background animation in the end world in commit 63016fc
 * Modify the instruction in the game in commit fad0ba5
 
-Jirapat(206)
-*Change world to show scoreboard to end world in commit 6217515
+Jirapat(206)  
+* Change world to show scoreboard to end world in commit 6217515
