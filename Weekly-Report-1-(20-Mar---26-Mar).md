@@ -7,4 +7,4 @@ Tindanai (210)
  - designed and fined images and sound effects for the game
 
 I send late
- - add effects when mouse is over the buttons
+ - add effects when mouse hover the buttons
