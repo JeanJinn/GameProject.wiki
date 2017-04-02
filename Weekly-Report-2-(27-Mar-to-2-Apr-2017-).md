@@ -1,6 +1,6 @@
 Tindanai(210)
 
-* Add more sound effects, typing sound and correct sound in commit b07c5ed
+* Add more sound effects, typing sound, correct sound, and wrong sound in commit b07c5ed
 * Add max score and reset max score in commit b07c5ed
 * Add background animation in the end world in commit 63016fc
 * Modify the instruction in the game in commit fad0ba5
