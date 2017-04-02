@@ -6,5 +6,5 @@ Tindanai (210)
  - designed new mode of the game
  - designed and fined images and sound effects for the game
 
-I send late
+Tindanai (210) // I send late
  - add effects when mouse hover the buttons
